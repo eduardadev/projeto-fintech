@@ -17,10 +17,8 @@ h5 {
 }
 
 #saldo,
-#cartao {
-    color: white;
-}
-
-img {
-    width: 85px;
+#saldo *,
+#cartao,
+#cartao * {
+    color: #ffffff !important;
 }
