@@ -11,12 +11,16 @@ body{
 h1{  color: white; 
 }
 
-h5{
-    font-family: Arial, Helvetica, sans-serif; 
+h5 {
+    font-family: Arial, Helvetica, sans-serif;
     color: white;
 }
 
-img{
-   
-  width: 85px;
+#saldo,
+#cartao {
+    color: white;
+}
+
+img {
+    width: 85px;
 }
